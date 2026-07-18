@@ -10,7 +10,7 @@ import { Footer } from "@/components/footer";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-slate-950 text-white overflow-hidden">
+    <main className="min-h-screen bg-gradient-to-b from-dark-900 via-dark-850 to-dark-900 text-white overflow-hidden">
       <Navbar />
       <HeroSection />
       <AboutSection />
